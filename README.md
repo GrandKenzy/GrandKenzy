@@ -4,6 +4,11 @@ Soy un desarrollador independiente. Me interesa la ingeniería de software, los 
 
 Actualmente desarrollo proyectos propios relacionados con programación, análisis de código y sistemas.
 
+## Sitios oficiales
+
+- [Discentra](https://discentra.net) — Sitio oficial de Discentra.
+- [Central](https://central.discentra.net) — Plataforma Central de Discentra.
+
 ## Índice de proyectos y publicaciones
 
 Este índice reúne mis proyectos y publicaciones para facilitar que los motores de búsqueda identifiquen mi trabajo actual y lo relacionen con sus repositorios y documentos oficiales.
