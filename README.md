@@ -8,6 +8,6 @@ Este perfil funciona principalmente como una referencia para que los motores de 
 
 ## Ensayos
 
-- [La consciencia y la continuidad](ensayos/continuidad-y-consciencia.md) — Una reflexión sobre la identidad personal, la consciencia y la continuidad de la existencia.
+- [La consciencia y la continuidad](https://github.com/GrandKenzy/GrandKenzy/blob/main/ensayos/continuidad-y-consciencia.md) — Una reflexión sobre la identidad personal, la consciencia y la continuidad de la existencia.
 
 También me gustan la filosofía, explorar ideas y, por supuesto, la pizza.
